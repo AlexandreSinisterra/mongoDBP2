@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "España",
+    "partidos": ["PSOE", "PP", "VOX"],
+    "org": "UE",
+    "id_presidente": "PRESIDENTE_ID_1"
+  },
+  {
+    "nome": "Francia",
+    "partidos": ["Renaissance", "LR", "RN"],
+    "org": "UE",
+    "id_presidente": "PRESIDENTE_ID_2"
+  },
+  {
+    "nome": "Portugal",
+    "partidos": ["PS", "PSD", "BE"],
+    "org": "UE",
+    "id_presidente": "PRESIDENTE_ID_3"
+  }
+]

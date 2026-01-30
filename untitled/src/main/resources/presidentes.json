@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "Pedro Sánchez",
+    "partido": "PSOE",
+    "idade": 51
+  },
+  {
+    "nome": "Emmanuel Macron",
+    "partido": "Renaissance",
+    "idade": 46
+  },
+  {
+    "nome": "Marcelo Rebelo de Sousa",
+    "partido": "PSD",
+    "idade": 75
+  }
+]
